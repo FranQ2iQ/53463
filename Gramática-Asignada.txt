@@ -1,0 +1,45 @@
+instrucciones:
+  instruccion
+  | instrucciones instruccion
+  ;
+instruccion: bucle;
+bucle:
+  "do" "{" sentencia "}" "while" "(" condición ")" ";"
+  ;
+sentencia:
+  salida
+  | salida sentencia
+  | terminar
+  ;
+salida:
+  "puts" "(" cadena ")" ";"
+  ;
+terminar:
+  "break" ";"
+  ;
+condición:
+  "0"
+  | "1"
+  ;
+cadena:
+  "\" "caracteres" "\"
+  ;
+caracteres:
+  caracter
+  | caracteres caracter
+  ;
+caracter:
+  letra
+  | digito 
+  | símbolo
+  ;
+letra:
+  "a"...."z"
+  | "A"...."Z"
+  ;
+digito:
+  "0"...."9"
+  ;
+símbolo:
+  "."|","|"!"|"?"|":"|";"|"'"
+  ; 
