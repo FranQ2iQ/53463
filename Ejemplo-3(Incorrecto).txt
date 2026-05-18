@@ -1,0 +1,3 @@
+do {
+    puts("Test");
+} while (5); //Dígito no permitido "5", solo admite "0" o "1"
