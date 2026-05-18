@@ -1,0 +1,8 @@
+do {
+    puts("Primera linea");
+} while (0);
+
+do {
+    puts("Segunda linea");
+    break;
+} while (1);
