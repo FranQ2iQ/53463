@@ -1,0 +1,4 @@
+do {
+    break; // no hay regla de derivación que permite colocar un "break" antes que un "puts"
+    puts("Invalido");
+} while (1);
